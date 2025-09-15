@@ -7,6 +7,12 @@
  * Version: 1.0
  */
 
+/**
+ * Configure WordPress PHPMailer for SMTP
+ *
+ * @param PHPMailer $phpmailer
+ */
+
 add_action('phpmailer_init', function ($phpmailer) {
     $phpmailer->isSMTP();
     $phpmailer->Host       = SMTP_HOST;

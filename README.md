@@ -7,6 +7,12 @@ Easily send WordPress emails via SMTP using wp-config or environment variables.
 
 ---
 
+## Plugin Assets
+
+### Banner
+
+![Plugin Banner](assets/banner-1544x500.png)
+
 ## Features
 
 - Works automatically as a **Must-Use Plugin** (`mu-plugins`), no activation needed.
