@@ -94,13 +94,13 @@ SMTP_FROM_NAME=Your Website Name
    }
 
    // --- SMTP Config ---
-   define('SMTP_HOST', $\_ENV['SMTP_HOST']);
-   define('SMTP_PORT', $\_ENV['SMTP_PORT']);
-   define('SMTP_USER', $\_ENV['SMTP_USER']);
-   define('SMTP_PASS', $\_ENV['SMTP_PASS']);
-   define('SMTP_SECURE', $\_ENV['SMTP_SECURE']);
-   define('SMTP_FROM_EMAIL', $\_ENV['SMTP_FROM_EMAIL']);
-   define('SMTP_FROM_NAME', $\_ENV['SMTP_FROM_NAME']);
+   define('SMTP_HOST', $_ENV['SMTP_HOST']);
+   define('SMTP_PORT', $_ENV['SMTP_PORT']);
+   define('SMTP_USER', $_ENV['SMTP_USER']);
+   define('SMTP_PASS', $_ENV['SMTP_PASS']);
+   define('SMTP_SECURE', $_ENV['SMTP_SECURE']);
+   define('SMTP_FROM_EMAIL', $_ENV['SMTP_FROM_EMAIL']);
+   define('SMTP_FROM_NAME', $_ENV['SMTP_FROM_NAME']);
 
    ```
 
